@@ -9,10 +9,7 @@ const About = () => {
         <div className="grid md:grid-cols-2 gap-12 mb-12">
           <div>
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              A dedicated, final-year Computer Science student at Tshwane University of Technology (TUT) 
-              seeking a 6-month Work Integrated Learning (WIL) placement. Rigorously trained across 
-              the core academic tracks of Software Development, Web/Mobile Solutions Development, 
-              Database Administration, Data Science, Systems Analysis, and Quality Engineering.
+              Driven and detail-oriented Full Stack Developer with a strong foundation in both front-end and back-end technologies. Proficient in designing scalable backend APIs and responsive modern frontend interfaces using Python, C#, JavaScript, React, FastAPIs, and PostgreSQL. Adept at collaborating in agile environments, implementing best practices in software development, and delivering high-quality solutions that meet client requirements.  
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
               Highly motivated to join a professional environment where I can immediately apply 

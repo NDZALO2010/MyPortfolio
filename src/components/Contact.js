@@ -12,7 +12,7 @@ const Contact = () => {
             <h3 className="text-2xl font-bold text-primary mb-8">Contact Information</h3>
             <div className="space-y-6">
               <div className="flex items-start">
-                <span className="text-2xl text-accent mr-4">📧</span>
+                <span className="text-2xl text-accent mr-4"></span>
                 <div>
                   <h4 className="font-bold text-primary mb-1">Email</h4>
                   <a
@@ -25,7 +25,7 @@ const Contact = () => {
               </div>
 
               <div className="flex items-start">
-                <span className="text-2xl text-accent mr-4">📱</span>
+                <span className="text-2xl text-accent mr-4"></span>
                 <div>
                   <h4 className="font-bold text-primary mb-1">Phone</h4>
                   <p className="text-gray-700">0815912614</p>
@@ -33,7 +33,7 @@ const Contact = () => {
               </div>
 
               <div className="flex items-start">
-                <span className="text-2xl text-accent mr-4">📍</span>
+                <span className="text-2xl text-accent mr-4"></span>
                 <div>
                   <h4 className="font-bold text-primary mb-1">Location</h4>
                   <p className="text-gray-700">
@@ -45,7 +45,7 @@ const Contact = () => {
               </div>
 
               <div className="flex items-start">
-                <span className="text-2xl text-accent mr-4">🔗</span>
+                <span className="text-2xl text-accent mr-4"></span>
                 <div>
                   <h4 className="font-bold text-primary mb-1">LinkedIn</h4>
                   <a
@@ -60,7 +60,7 @@ const Contact = () => {
               </div>
 
               <div className="flex items-start">
-                <span className="text-2xl text-accent mr-4">💻</span>
+                <span className="text-2xl text-accent mr-4"></span>
                 <div>
                   <h4 className="font-bold text-primary mb-1">GitHub</h4>
                   <a

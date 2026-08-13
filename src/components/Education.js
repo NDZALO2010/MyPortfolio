@@ -5,14 +5,14 @@ const Education = () => {
     {
       institution: 'Tshwane University of Technology (TUT)',
       program: 'Computer Science (Expected Completion: 2026)',
-      icon: '🎓',
+      icon: '',
       details:
         'Final-year student with rigorous training in Software Development, Web/Mobile Solutions, Database Administration, Data Science, Systems Analysis, and Quality Engineering.',
     },
     {
       institution: 'Hanyani Nkuzana High School',
       program: 'Grade 12 (Completed: 2020)',
-      icon: '📚',
+      icon: '',
       details: 'Strong academic foundation in mathematics, science, and technology.',
     },
   ];
