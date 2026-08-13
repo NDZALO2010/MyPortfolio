@@ -75,42 +75,13 @@ const Contact = () => {
               </div>
             </div>
           </div>
-
-          {/* References */}
-          <div>
-            <h3 className="text-2xl font-bold text-primary mb-8">References</h3>
-            <div className="bg-accent/10 p-8 rounded-lg border-l-4 border-accent">
-              <div className="mb-8">
-                <h4 className="text-lg font-bold text-primary mb-2">
-                  Academic Reference
-                </h4>
-                <p className="text-gray-700 mb-2">
-                  <span className="font-semibold">Lecturer</span>
-                </p>
-                <p className="text-gray-600 mb-1">Tshwane University of Technology</p>
-                <p className="text-gray-600">
-                  <span className="font-semibold">Email:</span>{' '}
-                  <a href="mailto:MemaniV@tut.ac.za" className="text-accent hover:underline">
-                    MemaniV@tut.ac.za
-                  </a>
-                </p>
-                <p className="text-gray-600">
-                  <span className="font-semibold">Phone:</span> (012) 382-9749
-                </p>
-              </div>
-
-              <p className="text-gray-700 text-sm italic">
-                References available upon request. Contact information provided for academic 
-                verification and professional inquiries.
-              </p>
-            </div>
-          </div>
+          
         </div>
 
         {/* Call to Action */}
         <div className="mt-12 text-center">
           <p className="text-gray-700 mb-6 text-lg">
-            I'm actively seeking a 6-month WIL placement opportunity. Let's connect!
+            I'm actively seeking an opportunity. Let's connect!
           </p>
           <a
             href="mailto:Ndzalomathebula1@gmail.com"
